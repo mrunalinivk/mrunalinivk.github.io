@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mrunalini Kshirsagar</title>
+<meta name="description" content="Mrunalini Kshirsagar. Ingenieurin an der Schnittstelle von Mechanik, Elektronik und Software.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* White page, ink text. Natural pastels in the drawings and footer: sky, sage, blush, butter. */
+:root{color-scheme:light;--or:#D6E7EF;--co:#3B6883;--pe:#F9E4DE;--ye:#F5E3AC;--ink:#2C343B;--mu:#565B63}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+.w{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+a{color:inherit;text-underline-offset:.2em}a:hover{color:var(--co)}
+button{font:600 16px/1.2 Archivo,Arial,sans-serif;color:inherit;cursor:pointer;min-height:44px;border:0;background:none;padding:10px 12px;border-radius:8px}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+html[lang=de] body [lang=en],html[lang=en] body [lang=de]{display:none}
+svg{display:block}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;justify-content:flex-end;align-items:center;gap:4px;padding-top:16px;margin-right:-12px}.top a{padding:10px 12px;text-decoration:none;font-weight:500}
+.top button{color:var(--mu);font-weight:500}.top button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.hi[hidden],.pan[hidden]{display:none!important}::view-transition-group(root){animation-duration:.2s}.hi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px clamp(28px,5vw,72px);align-items:center;padding-block:clamp(32px,5vw,72px) clamp(32px,4vw,56px)}
+h1{font-size:clamp(42px,6.4vw,80px);line-height:1;font-weight:700;letter-spacing:-.035em}
+.hi p{font-size:clamp(20px,2vw,26px);line-height:1.38;text-wrap:pretty}
+.pan{background:var(--or);overflow:hidden}.pan svg{width:100%;height:clamp(200px,25vw,330px)}
+.tr{animation:tr 18s linear infinite}@keyframes tr{45%{transform:translateX(1500px)}45.01%{transform:translateX(-1650px)}}
+.wh{transform-box:fill-box;transform-origin:center;animation:ro 1.6s linear infinite}@keyframes ro{to{transform:rotate(360deg)}}
+.hi>div>p{margin-top:18px}.hi .hl{font-size:clamp(22px,2.4vw,30px);line-height:1.25;font-weight:600;letter-spacing:-.015em;text-wrap:balance}.mc{justify-self:center;width:clamp(210px,24vw,300px);aspect-ratio:1;border-radius:50%;overflow:hidden;isolation:isolate;background:#D6E7EF}.me{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.2);transform-origin:50% 12%}
+.cl{animation:cl 70s linear infinite}@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1240px)}}.ms{animation:ms 3.6s linear infinite}@keyframes ms{to{transform:translateX(-310px)}}.dv{animation:dv .5s ease-in-out infinite}@keyframes dv{50%{transform:translateY(-4px)}}
+.hi h1,.hi p{animation:up .6s ease-out backwards}.hi p{animation-delay:.12s}.hi p+p{animation-delay:.2s}@keyframes up{from{opacity:0;transform:translateY(20px)}}
+.ln{animation:ln 1.4s linear infinite}@keyframes ln{to{transform:translateX(-120px)}}
+.nm{margin-right:auto;font-weight:600}@media(max-width:560px){.top{flex-wrap:wrap;justify-content:flex-start;gap:0;margin-right:0}.nm{flex:1 1 150px}.top button{padding-inline:9px}.top a{order:2}.top a:first-of-type{margin-left:-12px}}
+@media(max-width:760px){.mc{width:min(56vw,220px)}.hi{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="w">
+<div class="top"><b class="nm">Mrunalini Kshirsagar</b><a href="#ueber"><span lang="de">Über mich</span><span lang="en">About</span></a><a href="#stationen"><span lang="de">Stationen</span><span lang="en">Work</span></a><a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a><button id="ps" aria-pressed="false"><svg class="st" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2H7V16H3ZM11 2H15V16H11Z"/></svg><svg class="go" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2L16 9L4 16Z"/></svg></button><button id="de" aria-pressed="true" aria-label="Deutsch">DE</button><button id="en" aria-pressed="false" aria-label="English">EN</button></div>
+<div class="hi" id="hi"><div><h1><span lang="de">Hallo, ich bin Mrunalini.</span><span lang="en">Hi, I’m Mrunalini.</span></h1>
+<p class="hl" id="ueber"><span lang="de">Ingenieurin an der Schnittstelle von Mechanik, Elektronik und Software.</span><span lang="en">Engineer at the interface of mechanics, electronics and software.</span></p>
+</div>
+
+
+<div class="mc"><video class="me" id="me" src="portrait.mp4" poster="poster.jpg" width="900" height="900" muted loop playsinline preload="auto" aria-label="Animated drawn portrait of Mrunalini"></video></div></div>
+</header>
+<div class="pan" id="pan"><svg viewBox="0 0 1240 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing: a blue train overtakes a white car">
+<defs><path id="body" d="M112 262C108 225 118 196 150 186C190 176 215 172 235 160C290 122 360 100 460 98C570 96 640 118 720 168C800 176 900 186 950 206C985 220 996 245 994 272C993 288 985 296 965 298L914 298A74 74 0 0 0 766 298L329 298A74 74 0 0 0 181 298L130 296C118 294 113 280 112 262Z"/>
+<g id="car"><path d="M176 300V218H918V300Z" fill="#4A5660"/><use href="#body" fill="#fff"/><path d="M112 256C320 238 720 234 993 256Q996 292 965 298H914A74 74 0 0 0 766 298H329A74 74 0 0 0 181 298L130 296Q112 290 112 256Z" fill="#D5DAE2"/><path d="M256 167C308 131 372 116 450 114L455 168ZM473 114C566 112 628 130 694 171L475 168Z" fill="#62747F"/><path d="M300 158L352 124L386 118L338 160ZM520 160L560 116L586 119L552 161Z" fill="#fff" opacity=".18"/><path d="M463 114L468 292M700 180C706 220 700 262 752 292" fill="none" stroke="#8b929d" stroke-width="3"/><path d="M288 196H322M488 196H522" stroke="#5a616b" stroke-width="7" stroke-linecap="round"/><path d="M113 216Q138 210 160 212L156 226Q132 226 112 232Z" fill="#DE8F88"/><path d="M934 212Q966 216 984 238L944 232Z" fill="#FDF0C4"/></g>
+<g id="rim"><circle r="62" fill="#4A5660"/><circle r="42" fill="#D5DAE2"/><path d="M-6 -40H6L4 0H-4ZM-6 40H6L4 0H-4ZM-40 -6V6L0 4V-4ZM40 -6V6L0 4V-4Z" fill="#7F8B94"/><circle r="10" fill="#4A5660"/></g>
+<g id="co"><rect width="318" height="104" rx="12" fill="#92B4CA"/><path d="M0 64H318V76H0Z" fill="#F5E3AC"/><path d="M12 0H306Q318 0 318 12H0Q0 0 12 0Z" fill="#789CB4"/><path d="M52 24H88V52H52ZM98 24H134V52H98ZM144 24H180V52H144ZM190 24H226V52H190ZM236 24H272V52H236Z" fill="#FCF7EA"/><path d="M14 22H38V104H14ZM284 22H306V104H284Z" fill="#83A6BE"/><path d="M40 104H110V114H40ZM214 104H284V114H214Z" fill="#4A5660"/><g fill="#4A5660"><circle cx="54" cy="116" r="12"/><circle cx="96" cy="116" r="12"/><circle cx="228" cy="116" r="12"/><circle cx="270" cy="116" r="12"/></g></g></defs>
+<circle cx="905" cy="132" r="92" fill="#FBEDC4"/>
+<g class="cl" fill="#fff" opacity=".8"><path d="M150 118a24 24 0 0 1 44 -14a30 30 0 0 1 54 8a20 20 0 0 1 8 38H158a17 17 0 0 1 -8 -32Z"/><path d="M610 78a18 18 0 0 1 34 -10a23 23 0 0 1 42 6a15 15 0 0 1 6 29H616a13 13 0 0 1 -6 -25Z"/><path d="M1390 118a24 24 0 0 1 44 -14a30 30 0 0 1 54 8a20 20 0 0 1 8 38H1398a17 17 0 0 1 -8 -32Z"/><path d="M-630 78a18 18 0 0 1 34 -10a23 23 0 0 1 42 6a15 15 0 0 1 6 29H-624a13 13 0 0 1 -6 -25Z"/></g>
+<path d="M0 232C160 150 300 160 440 214C600 130 760 170 900 214C1040 160 1160 176 1240 206V400H0Z" fill="#CCDFC6"/><path d="M0 262C220 204 420 240 640 246C860 216 1060 250 1240 236V400H0Z" fill="#B5D0AE"/>
+<path d="M0 292H1240V400H0Z" fill="#DCCBB6"/><path d="M0 290H1240" stroke="#4A5660" stroke-width="5"/><path d="M0 300H1240" stroke="#BBA58E" stroke-width="8" stroke-dasharray="16 14"/>
+<g class="tr"><g transform="translate(-190 160)"><use href="#co"/><use href="#co" x="326"/><use href="#co" x="652"/><g transform="translate(978 0)"><path d="M0 12Q0 0 12 0H232Q280 4 306 52L318 92Q320 104 306 104H0Z" fill="#92B4CA"/><path d="M0 64H311L314 76H0Z" fill="#F5E3AC"/><path d="M222 18H240Q262 24 280 52H222Z" fill="#62747F"/><path d="M30 24H170V50H30Z" fill="#789CB4"/><path d="M44 30V44M64 30V44M84 30V44M104 30V44M124 30V44M144 30V44" stroke="#92B4CA" stroke-width="6"/><circle cx="302" cy="86" r="6" fill="#FDF0C4"/><path d="M30 104H110V114H30ZM200 104H280V114H200Z" fill="#4A5660"/><g fill="#4A5660"><circle cx="46" cy="116" r="12"/><circle cx="92" cy="116" r="12"/><circle cx="216" cy="116" r="12"/><circle cx="262" cy="116" r="12"/></g></g></g></g>
+<g class="ms" fill="none" stroke="#7F8B94"><path d="M0 128H1700" stroke-width="2"/><path d="M90 334V108M90 122H46M90 142L50 124" stroke-width="6"/><path d="M400 334V108M400 122H356M400 142L360 124" stroke-width="6"/><path d="M710 334V108M710 122H666M710 142L670 124" stroke-width="6"/><path d="M1020 334V108M1020 122H976M1020 142L980 124" stroke-width="6"/><path d="M1330 334V108M1330 122H1286M1330 142L1290 124" stroke-width="6"/><path d="M1640 334V108M1640 122H1596M1640 142L1600 124" stroke-width="6"/></g>
+<path d="M0 334H1240V400H0Z" fill="#A7B1B4"/><g class="ln"><path d="M0 384H1400" stroke="#fff" stroke-width="5" stroke-dasharray="60 60"/></g>
+<g transform="translate(430 224) scale(.42)"><g class="dv"><use href="#car"/></g><g transform="translate(255 290)"><g class="wh"><use href="#rim"/></g></g><g transform="translate(840 290)"><g class="wh"><use href="#rim"/></g></g></g>
+</svg></div>
+<style>
+main{padding-block:clamp(44px,5vw,72px) clamp(56px,8vw,104px)}main [hidden]{display:none}
+h2{font-size:clamp(26px,2.8vw,34px);line-height:1.1;font-weight:700;letter-spacing:-.025em}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin:22px 0 clamp(48px,6vw,80px)}.g:last-child{margin-bottom:0}
+.c{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-radius:10px}.c:hover{color:var(--ink)}
+.c .p{border-radius:10px;overflow:hidden;height:clamp(190px,17vw,215px)}.p svg{width:100%;height:100%;overflow:visible;transition:transform .25s ease-out}.c:hover .p svg{transform:scale(1.04)}
+.c h3{font-size:23px;line-height:1.18;font-weight:700;letter-spacing:-.018em;margin-top:14px;text-wrap:balance}.c:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+.c.wide{grid-column:span 2}
+.bk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;text-decoration:none;margin-bottom:14px}.bk svg,.nx>svg{width:20px;flex:none}
+@media(max-width:480px){.c h3,.dt h1,.nx strong{hyphens:auto}}.dt h1{font-size:clamp(34px,5vw,60px);line-height:1.04;text-wrap:balance;max-width:20ch;outline:0}.dt .who{margin-top:16px;font-weight:600}.dt .who i{display:block;font-style:normal;font-weight:400;color:var(--mu)}
+.dt .p{height:clamp(220px,30vw,380px);border-radius:12px;overflow:hidden;margin:30px 0 40px}.dt .p svg{padding-block:3%}
+.ld{font-size:clamp(19px,1.9vw,23px);line-height:1.48;max-width:62ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(28px,5vw,72px);margin-top:44px}.two h2{font-size:22px;margin-bottom:12px}.two div+div>h2:not(:first-child){margin-top:28px}
+.fl{counter-reset:n}.fl li{position:relative;padding:0 0 22px 34px}.fl li::before{content:"";position:absolute;left:0;top:6px;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--ink)}.fl li:not(:last-child)::after{content:"";position:absolute;left:7px;top:22px;bottom:-6px;border-left:2px solid var(--ink)}.fl li:last-child::before{background:var(--ink)}
+.nx{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:52px;padding:22px 26px;border-radius:12px;text-decoration:none;min-height:88px;color:var(--ink)}.nx:hover{color:var(--ink)}.nx small{display:block;font-size:16px}.nx strong{font-size:clamp(20px,2.2vw,26px);line-height:1.2;letter-spacing:-.018em}.nx:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+/* Drawings move only inside .play. Every cycle starts and ends at rest, so stopping never jumps. */
+.fd,.mv,.pf{opacity:0}.tu,.pu,.spin{transform-box:fill-box;transform-origin:center}
+.play .tu,.play .spin{animation:ro 1.6s linear infinite}.play .spin{animation-duration:3.2s}
+.play .fd{opacity:1;animation:fd .8s linear infinite}@keyframes fd{to{stroke-dashoffset:-32}}
+.play .bk1,.play .wv{animation:bk 1.2s ease-in-out infinite}@keyframes bk{50%{opacity:.12}}
+.play .hp{animation:hp 1.6s ease-in-out infinite}@keyframes hp{35%{transform:translateY(-13px)}70%{transform:none}}
+.play .mv{animation:mv 2.4s ease-in-out infinite}@keyframes mv{8%,92%{opacity:1}to{transform:translateX(400px)}}
+.play .pu{animation:pu 1.2s ease-in-out infinite}@keyframes pu{50%{transform:scale(1.4)}}
+.play .bo{animation:bo .4s ease-in-out infinite}@keyframes bo{50%{transform:translateY(-3px)}}
+.play .ex{animation:ex 3.2s ease-in-out infinite}@keyframes ex{40%,65%{transform:translateY(var(--y))}}
+.play .pf{animation:pf 1.5s ease-out infinite}@keyframes pf{15%{opacity:.95}to{opacity:0;transform:translate(-34px,-52px)}}
+.play .cv{animation:cv 3.2s linear infinite}@keyframes cv{to{transform:translateX(305px)}}
+.hd{transform-origin:240px 106px}.play .hd{animation:ro 3.2s linear infinite}
+.still *{animation-play-state:paused!important}
+@media(max-width:900px){.g{grid-template-columns:1fr 1fr}}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.g{grid-template-columns:minmax(0,1fr);gap:32px}.c.wide{grid-column:auto}}
+.c .p{transition:box-shadow .2s}.c:hover .p{box-shadow:0 10px 26px #2C343B26}
+.dt .fl li{animation:up .35s ease-out backwards}.dt .fl li:nth-child(1){animation-delay:0.13s}.dt .fl li:nth-child(2){animation-delay:0.20s}.dt .fl li:nth-child(3){animation-delay:0.27s}.dt .fl li:nth-child(4){animation-delay:0.34s}.dt .fl li:nth-child(5){animation-delay:0.41s}
+#pv{position:fixed;z-index:10;left:0;top:0;display:flex;align-items:center;gap:12px;width:min(330px,calc(100vw - 24px));padding:14px 18px 14px 14px;background:#fff;border-radius:12px;box-shadow:0 12px 34px #2C343B38,0 0 0 1px #2C343B1a;line-height:1.3;pointer-events:none;visibility:hidden;opacity:0;scale:.92;transition:opacity .15s,scale .18s ease-out,visibility 0s .18s}
+#pv.on{visibility:visible;opacity:1;scale:1;transition:opacity .15s,scale .18s ease-out}#pv i{flex:none;width:12px;align-self:stretch;border-radius:4px}#pv b{display:block;font-weight:650}#pv span span{color:var(--mu);font-size:16px}#pv b span,#pv p span{color:inherit;font-size:inherit}#pv p{margin-top:7px;font-size:16px;line-height:1.38}
+.dt h1,.dt .who,.dt .ld{animation:up .45s ease-out backwards}.dt .who{animation-delay:.08s}.dt .ld{animation-delay:.16s}
+.dt .p{view-transition-name:pic}::view-transition-group(pic){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+.nx>svg,.bk svg{transition:transform .2s}.nx:hover>svg{transform:translateX(6px)}
+/* Small version of the next station's drawing; edges fade so roads and belts run out softly */
+.nx>span:first-child{flex:1}.np{flex:none;width:184px;height:115px;margin-block:-14px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}.np svg{width:100%;height:100%;transition:transform .25s ease-out}.nx:hover .np svg{transform:scale(1.04)}
+@media(max-width:560px){.nx{gap:12px;padding-inline:18px}.np{width:100px;height:63px;margin-block:0}}.bk:hover svg{transform:translateX(-4px)}
+#ps{width:44px;padding:0;display:grid;place-items:center}#ps svg{width:18px;fill:currentColor}#ps .go,.still #ps .st{display:none}.still #ps .go{display:block}
+</style>
+<main class="w" id="main">
+<div id="home"><section id="stationen"><h2><span lang="de">Woran ich gearbeitet habe</span><span lang="en">What I have worked on</span></h2><div class="g" id="g0"></div></section></div>
+<article class="dt" id="detail" hidden></article>
+</main>
+<style>
+footer{background:#D3E3D0;color:var(--ink);padding-block:clamp(48px,7vw,96px)}footer .w{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px clamp(28px,5vw,72px)}
+footer h2{margin-bottom:18px}.mail{font-size:clamp(22px,2.9vw,36px);font-weight:600;letter-spacing:-.02em}
+footer button{border:2px solid var(--ink);padding-inline:18px}footer button:hover{background:var(--ink);color:#fff}.ct{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.al p+p{margin-top:12px}
+@media(max-width:760px){footer .w{grid-template-columns:minmax(0,1fr)}}
+@media print{.pan,.top,footer button{display:none}.c,.two>div{break-inside:avoid}main{padding-block:16px}body{font-size:12px}footer{background:none;color:var(--ink);padding:0}}
+</style>
+<footer id="kontakt"><div class="w">
+<div><h2><span lang="de">Schreib mir</span><span lang="en">Write to me</span></h2><a class="mail" href="mailto:mrunalinide@gmail.com">mrunalinide@gmail.com</a>
+<div class="ct"><button id="cp" aria-live="polite"><span lang="de">Adresse kopieren</span><span lang="en">Copy address</span></button><a href="https://linkedin.com/in/mrunalinikshirsagar">LinkedIn</a></div></div>
+</div></footer>
+<div id="pv" aria-hidden="true"></div>
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+const t=a=>Array.isArray(a)?`<span lang="de">${a[0]}</span><span lang="en">${a[1]}</span>`:a; // [de,en], CSS shows one
+const pic=(bg,s)=>`<svg viewBox="0 0 480 300" aria-hidden="true"><rect width="480" height="300" fill="${bg}"/>${s}</svg>`;
+const tree=(x,hit)=>`<g transform="translate(${x} 0)"><path d="M75 70V118M30 118H120M30 118V166M120 118V166M8 166H52M8 166V214M52 166V214M98 166H142M98 166V214M142 166V214" fill="none" stroke="#4A5660" stroke-width="4"/>${[[75,62,20],[30,140,17],[120,140,17],[8,222,14],[52,222,14],[98,222,14],[142,222,14]].map(([a,b,r],i)=>`<circle ${hit.includes(i)?'class="pu"':''} cx="${a}" cy="${b}" r="${r}" fill="${hit.includes(i)?'#E9AA97':'#fff'}" stroke="#4A5660" stroke-width="4"/>`).join('')}</g>`;
+const card=(x,y,c)=>`<g transform="translate(${x} ${y})"><g class="hp" style="animation-delay:${x/1240}s"><rect width="118" height="86" rx="7" fill="#fff"/><path d="M16 22H78M16 40H100M16 56H88" stroke="#C8D2DA" stroke-width="7" stroke-linecap="round"/><circle cx="102" cy="74" r="17" fill="${c}"/><path d="M94 74L100 81L111 68" fill="none" stroke="#4A5660" stroke-width="4"/></g></g>`;
+const D=[
+{w:['Seit Dezember 2026','Since December 2026'],h:'BMW Group',r:['Praktikum, E/E-Integration und Absicherung Gesamtfahrzeug','Internship, whole-vehicle E/E integration and validation'],
+d:['Licht, Lüfter, Steuergeräte: Alles im Auto hängt am Energiebordnetz. Ich arbeite in dem Team mit, das es zusammen mit den E-Mobilitätsfunktionen ins Fahrzeug bringt und absichert.','Lights, fans, control units: everything in a car depends on its power supply. I’m on the team that brings it into the vehicle, together with the e-mobility functions, and validates it.'],
+p:pic('#B5CFAF',`<g fill="none" stroke="#E9AA97" stroke-width="8" stroke-linejoin="round"><path d="M168 168H232V74H330"/><path d="M232 150H330"/><path d="M232 168V228H330"/><g class="fd" stroke="#fff" stroke-width="4" stroke-dasharray="8 24"><path d="M168 168H232V74H330"/><path d="M232 150H330"/><path d="M232 168V228H330"/></g></g><rect x="48" y="112" width="122" height="112" rx="8" fill="#F5E3AC"/><path d="M48 142H170" stroke="#4A5660" stroke-width="5"/><rect x="64" y="98" width="26" height="16" fill="#D5DAE2"/><rect x="128" y="98" width="26" height="16" fill="#D5DAE2"/><path d="M68 184H92M126 184H150M138 172V196" stroke="#4A5660" stroke-width="7"/><path d="M334 48H364Q396 52 396 74Q396 96 364 100H334Z" fill="#fff"/><path class="bk1" d="M408 58L440 50M410 74H444M408 90L440 98" stroke="#FDF0C4" stroke-width="7" stroke-linecap="round"/><circle cx="362" cy="150" r="30" fill="#fff"/><path class="tu" d="M362 150Q352 128 366 126Q374 136 362 150Q384 142 385 156Q374 164 362 150Q370 172 356 173Q348 164 362 150Q340 158 339 144Q350 136 362 150Z" fill="#92B4CA"/><rect x="332" y="202" width="66" height="50" rx="5" fill="#fff"/><path d="M344 202V192M358 202V192M372 202V192M386 202V192" stroke="#fff" stroke-width="5"/><path class="bk1" d="M346 220H384M346 236H372" stroke="#92B4CA" stroke-width="6"/>`)},
+{w:['Mai bis September 2026','May to September 2026'],h:'CARIAD',r:['Werkstudentin, Software Engineering','Working student, software engineering'],
+d:['Warum haben wir das damals so entschieden? Nach zwei Jahren weiß das oft niemand mehr. Deshalb habe ich eine Pipeline gebaut, die technische Entscheidungen wie Code behandelt. Dazu Funktionen für die passende Webanwendung und KI-Agenten für alles, was sich ständig wiederholt.','Why did we decide it that way? After two years, often nobody remembers. So I built a pipeline that treats technical decisions like code. I also added features to the matching web app and built AI agents for the chores that keep coming back.'],
+k:'React, TypeScript, .NET, Docker, Git, LeanIX',
+p:pic('#92B4CA',`<path d="M40 226H440M116 226V170M240 226V112M364 226V152" stroke="#fff" stroke-width="6"/><g fill="#92B4CA" stroke="#fff" stroke-width="6"><circle cx="116" cy="226" r="13"/><circle cx="240" cy="226" r="13"/><circle cx="364" cy="226" r="13"/></g>${card(57,92,'#F5E3AC')}${card(181,40,'#E9AA97')}${card(305,76,'#F5E3AC')}<circle class="mv" cx="40" cy="226" r="9" fill="#E9AA97" stroke="#fff" stroke-width="4"/>`)},
+{w:['September 2024 bis Mai 2025','September 2024 to May 2025'],h:'Mercedes-Benz',r:['Masterarbeit, E/E-Technologien und Architektur','Master’s thesis, E/E technologies and architecture'],
+d:['Diagnosedaten beschreiben, wie man mit einem Steuergerät spricht. Ändern sie sich, muss auch die Software am Band nachziehen. Ich habe vier Algorithmen verglichen, die solche Änderungen selbst finden, und die Idee an einem Steuergerät aus einer Pilotserie geprüft.','Diagnostic data describes how to talk to a control unit. When it changes, the software on the assembly line has to follow. I compared four algorithms that find such changes on their own and tried the idea on a pilot-series control unit.'],
+k:'ODX/PDX, UDS, JSON/YAML',p:pic('#F9E4DE',tree(48,[])+tree(282,[2,5])+`<rect class="mv" x="40" y="30" width="7" height="222" rx="3" fill="#92B4CA"/>`)},
+{w:['April 2023 bis Juli 2024','April 2023 to July 2024'],h:'Mercedes-Benz',r:['Praktikum, danach Werkstudentin, Software-Update und Diagnose','Intern, then working student, software update and diagnostics'],
+d:['Updates per Funk klingen einfach, bis ein Versuchsfahrzeug mittendrin abbricht. Ich habe Testfahrten geplant, Steuergeräte geflasht und Fehler bis zur Ursache verfolgt. Für bekannte Fehlermuster in den Logs schrieb ich ein Python-Skript, das sie selbst erkennt.','Updating a car over the air sounds easy until a test vehicle quits halfway. I planned test drives, flashed control units and followed faults to their cause. For known fault patterns in the logs, I wrote a Python script that recognises them by itself.'],
+k:'Python, Power BI, Jira, Azure DevOps',
+p:pic('#F6D5CB',`<path d="M-1200 244H1700V700H-1200Z" fill="#A7B1B4"/><g transform="translate(30 126) scale(.385)"><g class="bo"><use href="#car"/></g><g transform="translate(255 290)"><g class="tu"><use href="#rim"/></g></g><g transform="translate(840 290)"><g class="tu"><use href="#rim"/></g></g></g><g fill="none" stroke="#92B4CA" stroke-width="9" stroke-linecap="round"><path class="wv" style="animation-delay:0.0s" d="M186 136Q210 116 234 136"/><path class="wv" style="animation-delay:0.2s" d="M166 112Q210 76 254 112"/><path class="wv" style="animation-delay:0.4s" d="M146 88Q210 36 274 88"/></g>`)},
+{w:['Ab Oktober 2022','From October 2022'],h:['FAU Erlangen-Nürnberg','FAU Erlangen-Nürnberg'],r:['Masterstudium Elektromobilität','Master’s programme in electromobility'],
+d:['E-Antriebe, künstliche Intelligenz und autonomes Fahren. Darum geht es im Studium. Am Lehrstuhl FAPS habe ich mir dazu angesehen, was am Ende eines Autolebens passiert: Leistungselektronik ist gelötet oder gesintert und fest verkapselt, und das macht das Recycling schwierig.','Electric drives, artificial intelligence and autonomous driving. That is what the degree covers. At the FAPS institute I looked at what happens at the end of a car’s life: power electronics are soldered or sintered and firmly encapsulated, which makes them hard to recycle.'],
+p:pic('#E3DCEB',`<g class="ex" style="--y:-52px"><path d="M60 96Q60 74 82 74H398Q420 74 420 96V196H60Z" fill="#4A5660" opacity=".16"/></g><rect x="60" y="216" width="360" height="30" fill="#7F8B94"/><g class="ex" style="--y:-8px"><rect x="60" y="196" width="360" height="20" fill="#E6B99B"/></g><g class="ex" style="--y:-18px"><rect x="60" y="172" width="360" height="24" fill="#fff"/></g><g class="ex" style="--y:-29px"><path d="M92 156H232V172H92ZM258 156H388V172H258Z" fill="#E6B99B"/></g><g class="ex" style="--y:-41px"><path d="M122 146H202V156H122ZM288 146H358V156H288Z" fill="#D5DAE2"/><rect x="122" y="126" width="80" height="20" fill="#92B4CA"/><rect x="288" y="126" width="70" height="20" fill="#92B4CA"/><path d="M180 126Q230 66 300 126M190 126Q242 82 310 126M340 126Q372 92 376 156" fill="none" stroke="#4A5660" stroke-width="4"/></g><path d="M80 246V262M130 246V262M180 246V262M230 246V262M280 246V262M330 246V262M380 246V262" stroke="#7F8B94" stroke-width="16"/>`)},
+{w:['September bis November 2021','September to November 2021'],h:'Force Motors',r:['Praktikum in der Traktorentwicklung','Internship in tractor development'],
+d:['Ein kleines Teil mit großer Verantwortung: Ich habe an einem hydraulischen Dichtungssystem gearbeitet, von der Recherche bis zur Konstruktion am Rechner.','A small part with a big job: I worked on a hydraulic sealing system, from research to CAD design.'],k:'CATIA, AutoCAD',
+p:pic('#F9E4DE',`<path d="M-1200 252H1700V700H-1200Z" fill="#DCCBB6"/><g fill="#fff"><circle class="pf" style="animation-delay:0s" cx="306" cy="72" r="10"/><circle class="pf" style="animation-delay:0.5s" cx="306" cy="72" r="10"/><circle class="pf" style="animation-delay:1s" cx="306" cy="72" r="10"/></g><g class="bo"><path d="M150 82H252L262 150H150Z" fill="#fff" stroke="#4A5660" stroke-width="8" stroke-linejoin="round"/><path d="M132 74H266" stroke="#4A5660" stroke-width="12" stroke-linecap="round"/><path d="M104 150H372Q388 152 388 170V208H104Z" fill="#E9AA97"/><path d="M388 164V208H330V150H372Q388 152 388 164Z" fill="#D9917E"/><path d="M342 166H376M342 180H376M342 194H376" stroke="#4A5660" stroke-width="5"/><path d="M306 150V84" stroke="#4A5660" stroke-width="11"/></g><g fill="#4A5660"><circle cx="152" cy="196" r="66"/><circle cx="352" cy="222" r="40"/></g><g fill="none" stroke="#7F8B94" stroke-width="9"><circle class="tu" cx="152" cy="196" r="58" stroke-dasharray="9 13.78"/><circle class="tu" cx="352" cy="222" r="35" stroke-dasharray="7 11.33"/></g><g fill="#F5E3AC"><circle cx="152" cy="196" r="34"/><circle cx="352" cy="222" r="19"/></g><circle cx="152" cy="196" r="9" fill="#4A5660"/><circle cx="352" cy="222" r="6" fill="#4A5660"/>`)},
+{w:['2017 bis 2021','2017 to 2021'],h:'Savitribai Phule Pune University',r:['Bachelor in Maschinenbau','Bachelor’s in mechanical engineering'],
+d:['Für meine Bachelorarbeit fuhr ich in Servicezentren von Daimler, Ashok Leyland und Tata Motors, um mir ausgefallene Kupplungsausrücklager anzusehen. Danach suchte ich mit Simulation und Prüfstand nach den Ursachen.','For my bachelor’s thesis I visited Daimler, Ashok Leyland and Tata Motors service centres to look at failed clutch release bearings. Then I searched for the causes with simulation and a test rig.'],k:'Ansys, Siemens NX',
+p:pic('#92B4CA',`<circle cx="240" cy="150" r="122" fill="#D5DAE2"/><circle cx="240" cy="150" r="98" fill="#4A5660"/><g class="spin"><circle cx="240" cy="150" r="98" fill="none"/>${[...Array(9)].map((_,i)=>`<circle cx="${(240+76*Math.cos(i*Math.PI/4.5)).toFixed(1)}" cy="${(150+76*Math.sin(i*Math.PI/4.5)).toFixed(1)}" r="19" fill="${i==2?'#E9AA97':'#fff'}"/>`).join('')}</g><circle cx="240" cy="150" r="54" fill="#D5DAE2"/><circle cx="240" cy="150" r="32" fill="#92B4CA"/>`)},
+{w:['August bis Dezember 2019','August to December 2019'],h:'Mercedes-Benz India',r:['Praktikum in der Produktion','Internship in production'],
+d:['Mein erstes Autowerk. Mit Taktzeitstudien suchte ich nach Engpässen am Band, und am Bandende half ich bei der Inbetriebnahme und Fehlerprüfung fertiger Fahrzeuge.','My first car plant. I ran cycle time studies to find bottlenecks on the line, and at the end of it I helped commission finished vehicles and check them for faults.'],k:['Lean-Methoden, Taktzeitstudien, XENTRY','Lean methods, cycle time studies, XENTRY'],
+p:pic('#F5E3AC',`<path d="M-1200 232H1700V254H-1200Z" fill="#4A5660"/><g fill="#fff">${[...Array(60)].map((_,i)=>`<circle cx="${20+(i-24)*40}" cy="243" r="6"/>`).join('')}</g><path d="M-300 254V700M-120 254V700M60 254V700M240 254V700M420 254V700M600 254V700M780 254V700" stroke="#4A5660" stroke-width="12"/><g class="cv">${[-650,-345,-40,265,570,875].map(x=>`<g transform="translate(${x} 156) scale(.215)"><use href="#car"/><use href="#rim" x="255" y="290"/><use href="#rim" x="840" y="290"/></g>`).join('')}</g><rect x="229" y="34" width="22" height="20" fill="#4A5660"/><circle cx="240" cy="106" r="58" fill="#fff" stroke="#4A5660" stroke-width="9"/><path d="M240 106V68A38 38 0 0 1 273 125Z" fill="#E9AA97"/><path class="hd" d="M240 106V66" stroke="#4A5660" stroke-width="6" stroke-linecap="round"/><circle cx="240" cy="106" r="6" fill="#4A5660"/>`)}
+];
+// Detail layer per station: id, question, steps, outcome, my part
+const X=[
+['bmw',['Das Energiebordnetz im Auto absichern','Validating a car’s power supply'],[['Funktionen ins Fahrzeug integrieren','Integrate functions into the vehicle'],['Am Prüfstand und im Fahrzeug testen','Test on the rig and in the vehicle'],['Testergebnisse und Fahrzeugdaten auswerten','Evaluate test results and vehicle data'],['Auffälligkeiten dokumentieren','Document anything unusual']],['Das Praktikum läuft gerade.','The internship is in progress.'],['Ich unterstütze bei der Auswertung von Test- und Fahrzeugdaten und bei Werkzeugen, die Absicherung und Datenanalyse automatisieren.','I support the evaluation of test and vehicle data, and the tools that automate validation and data analysis.']],
+['cariad',['Technische Entscheidungen wie Code verwalten','Managing technical decisions like code'],[['Entscheidung aufschreiben','Write the decision down'],['In Git versionieren','Version it in Git'],['Durch die Docs-as-Code-Pipeline schicken','Send it through the docs-as-code pipeline'],['In der Webanwendung nachlesen','Read it in the web app']],['Technische Entscheidungen sind nachvollziehbar, überprüfbar und werden in allen Teams gleich gepflegt.','Technical decisions are traceable, reviewable and kept the same way across teams.'],['Pipeline entworfen und umgesetzt, Funktionen entwickelt und mit Unit-Tests geprüft, KI-Agenten gebaut, Portfoliodaten in LeanIX bereinigt.','Designed and built the pipeline, developed features and checked them with unit tests, built AI agents, cleaned up portfolio data in LeanIX.']],
+['diagnosedaten',['Änderungen in Diagnosedaten automatisch finden','Finding changes in diagnostic data automatically'],[['Zwei Versionen der Diagnosedaten einlesen','Read two versions of the diagnostic data'],['Als Baumstrukturen vergleichen','Compare them as tree structures'],['Änderungen erkennen und einordnen','Detect and classify the changes'],['Konzept: Software am Band anpassen','Concept: adapt the software on the line']],['Ein Proof of Concept mit definierten Testszenarien. Das Konzept soll manuelle Nacharbeit in der Produktion verringern.','A proof of concept with defined test scenarios. The concept aims to reduce manual rework in production.'],['Methoden analysiert, Algorithmen ausgewählt, umgesetzt und bewertet. Die Ergebnisse habe ich selbst präsentiert.','Analysed the methods, then selected, implemented and evaluated the algorithms. I presented the results myself.']],
+['ota',['Fehler bei Software-Updates im Auto aufspüren','Tracking down failed software updates in cars'],[['Versuchsfahrzeug vorbereiten','Prepare the test vehicle'],['Update aufspielen','Install the update'],['Fehlerspeicher und Codierung prüfen','Check fault memory and coding'],['Fehler nachstellen und eingrenzen','Reproduce and narrow down the fault'],['Ticket bis zur Lösung verfolgen','Follow the ticket until it is solved']],['Ein Pilot, der Logs automatisch voranalysiert. Das lief vorher von Hand. Dazu Power-BI-Berichte für die Update-Kampagnen.','A pilot that pre-analyses logs automatically, which used to be done by hand. Plus Power BI reports for the update campaigns.'],['Testfälle geschrieben, Fahrzeuge und Fahrer koordiniert, Ausfälle als Erste analysiert und das Skript mit Fachexperten verfeinert.','Wrote test cases, coordinated vehicles and drivers, did the first analysis of failures and refined the script with domain experts.']],
+['fau',['Leistungselektronik besser recyceln','Making power electronics easier to recycle'],[['Aufbau der Module verstehen','Understand how modules are built'],['Löten und Sintern vergleichen','Compare soldering and sintering'],['Einfluss von Material und Design bewerten','Assess the effect of materials and design'],['Bessere Aufbauten vorschlagen','Propose better designs']],['Vorschläge für nachhaltigere Aufbauten in Elektromobilität und Industrie.','Proposals for more sustainable packaging in electromobility and industry.'],['Projektarbeit am Lehrstuhl FAPS, September 2024 bis Februar 2025: Recyclingfähigkeit bewertet und Vorschläge ausgearbeitet.','Student project at the FAPS institute, September 2024 to February 2025: assessed recyclability and worked out the proposals.']],
+['traktor',['Eine Hydraulikdichtung für Traktoren konstruieren','Designing a hydraulic seal for tractors'],[['Dichtungssysteme recherchieren','Research sealing systems'],['Lösung entwerfen','Draft a solution'],['Im CAD konstruieren','Design it in CAD']],['Ein konstruiertes Dichtungssystem in CATIA und AutoCAD.','A sealing system designed in CATIA and AutoCAD.'],['Recherche und Konstruktion.','Research and design.']],
+['lager',['Ausfälle von Kupplungslagern untersuchen','Investigating clutch bearing failures'],[['Ausfälle in Werkstätten aufnehmen','Record failures in service centres'],['Getriebesystem untersuchen','Study the transmission system'],['Mechanisch und thermisch simulieren','Run structural and thermal simulations'],['Am Prüfstand gegenprüfen','Check on the test rig']],['Fehlerursachen eingegrenzt und Lösungsansätze abgeleitet.','Failure causes narrowed down and possible fixes derived.'],['Daten vor Ort erhoben und die Analysen durchgeführt.','Collected the data on site and ran the analyses.']],
+['band',['Engpässe in der Autoproduktion finden','Finding bottlenecks in car production'],[['Taktzeiten aufnehmen','Record cycle times'],['Engpässe finden','Find the bottlenecks'],['Arbeit zwischen Stationen abstimmen','Balance work between stations']],['Engpässe und Potenziale in der Linie identifiziert.','Bottlenecks and potential on the line identified.'],['Taktzeitstudien und Taktabstimmung, dazu Mitarbeit an der Digitalisierung am Bandende.','Cycle time studies and line balancing, plus support in digitalising the end of the line.']]
+].map(([id,q,s,e,m],i)=>({...D[i],id,q,s,e,m}));
+const bg=x=>x.p.match(/fill="(#\w+)"/)[1],box=x=>`<div class="p" style="background:${bg(x)}">${x.p}</div>`;
+const arr=d=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const cardHtml=(x,i)=>`<a class="c${i?'':' wide'}" href="#${x.id}" id="c-${x.id}">${box(x)}<h3>${t(x.q)}</h3></a>`;
+const DE=['Deutschland','Germany'],IN=['Indien','India'],PL=[[['München','Munich'],DE],['Ingolstadt',DE],['Stuttgart',DE],['Stuttgart',DE],['Erlangen',DE],['Pune',IN],['Pune',IN],['Pune',IN]]; // shown in the details only
+$('g0').innerHTML=X.map(cardHtml).join('');
+const LIT=`<h2 style="margin-top:20px">Ladies in Technology</h2><p>${t(['Während des Praktikums war ich Co-Vorsitzende im Redaktionsteam. Ich habe die wöchentlichen Sitzungen geleitet und eine Veranstaltung organisiert, bei der wir ein Over-the-Air-Update live vorgeführt haben.','During the internship I co-chaired the editorial team. I led the weekly sessions and organised an event with a live demo of an over-the-air update.'])}</p>`;
+const detail=x=>{const n=X[(X.indexOf(x)+1)%X.length];return `<a class="bk" href="#stationen">${arr('M16 10H4M9 5L4 10L9 15')}${t(['Alle Stationen','All stations'])}</a><h1 tabindex="-1" id="dh">${t(x.q)}</h1><p class="who">${t(x.h)}, ${t(x.r)}<i>${t(PL[X.indexOf(x)][0])}, ${t(PL[X.indexOf(x)][1])}</i><i>${t(x.w)}</i></p>${box(x).replace('class="p"','class="p play"')}<p class="ld">${t(x.d)}</p><div class="two"><div><h2>${t(['So lief es ab','How it worked'])}</h2><ol class="fl" style="padding:0;margin:0;list-style:none">${x.s.map(a=>`<li>${t(a)}</li>`).join('')}</ol>${x.id=='ota'?LIT:''}</div><div><h2>${t(['Was dabei herauskam','What came out of it'])}</h2><p>${t(x.e)}</p><h2>${t(['Mein Anteil','My part'])}</h2><p>${t(x.m)}</p>${x.k?`<h2>${t(['Werkzeuge','Tools'])}</h2><p>${t(x.k)}</p>`:''}</div></div><a class="nx" href="#${n.id}" style="background:${bg(n)}"><span><small>${t(['Weiter mit','Next'])}: ${t(n.h)}</small><strong>${t(n.q)}</strong></span><span class="np">${n.p}</span>${arr('M4 10H16M11 5L16 10L11 15')}</a>`};
+// Play a drawing; stop() lets the running cycle finish
+const play=el=>{if(root.classList.contains('still'))return;el.dataset.on=1;if(el.classList.contains('play'))el.getAnimations({subtree:true}).forEach(a=>a.effect.updateTiming({iterations:Infinity}));else el.classList.add('play')};
+const stop=el=>{delete el.dataset.on;Promise.allSettled(el.getAnimations({subtree:true}).filter(a=>a.animationName).map(a=>{a.effect.updateTiming({iterations:(a.effect.getComputedTiming().currentIteration??0)+1});return a.finished})).then(()=>{if(!el.dataset.on)el.classList.remove('play')})};
+// Small preview by the pointer: company or university, year and one or two sentences
+const YR=[['seit 2026','since 2026'],'2026',['2024 bis 2025','2024 to 2025'],['2023 bis 2024','2023 to 2024'],['ab 2022','from 2022'],'2021',['2017 bis 2021','2017 to 2021'],'2019'],pv=$('pv');
+const TX=[['Licht, Lüfter, Steuergeräte: Alles hängt am Energiebordnetz. Ich helfe beim Testen und werte Fahrzeugdaten aus.','Lights, fans, control units: everything depends on it. I help with testing and evaluate vehicle data.'],
+['Eine Pipeline und eine Webanwendung, mit denen Teams nachlesen können, warum etwas so entschieden wurde.','A pipeline and a web app that let teams look up why something was decided the way it was.'],
+['Masterarbeit: Vier Algorithmen im Vergleich, die erkennen, was sich zwischen zwei Versionen geändert hat.','Master’s thesis: a comparison of four algorithms that detect what changed between two versions.'],
+['Updates per Funk an Versuchsfahrzeugen getestet und ein Python-Skript für bekannte Fehlermuster geschrieben.','Tested over-the-air updates on test vehicles and wrote a Python script for known fault patterns.'],
+['Die Module sind gelötet oder gesintert und fest verkapselt. Welche Materialien und Aufbauten machen es leichter?','The modules are soldered or sintered and firmly encapsulated. Which materials and designs would help?'],
+['Praktikum in der Entwicklung: von der Recherche bis zur Konstruktion in CATIA und AutoCAD.','R&amp;D internship: from research to the design in CATIA and AutoCAD.'],
+['Bachelorarbeit: Ausfälle in Werkstätten aufgenommen, dann mit Simulation und Prüfstand nach Ursachen gesucht.','Bachelor’s thesis: recorded failures in service centres, then looked for causes with simulation and a test rig.'],
+['Taktzeiten aufgenommen, Engpässe gesucht und am Bandende bei der Fehlerprüfung geholfen.','Recorded cycle times, looked for bottlenecks and helped with fault checks at the end of the line.']];
+const at=(x,y)=>{const w=pv.offsetWidth,h=pv.offsetHeight;pv.style.left=Math.max(12,x+18+w>root.clientWidth-12?x-w-14:x+18)+'px';pv.style.top=(y+20+h>innerHeight-12?y-h-14:y+20)+'px'};
+const peek=(x,a,b)=>{const i=X.indexOf(x);pv.innerHTML=`<i style="background:${bg(x)}"></i><span><b>${t(x.h)}</b><span>${t(YR[i])}</span><p>${t(TX[i])}</p></span>`;at(a,b);pv.classList.add('on')};
+const hide=()=>pv.classList.remove('on');
+const once=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;once.unobserve(e.target);const p=e.target.querySelector('.p,.np');play(p);requestAnimationFrame(()=>{if(!e.target.matches(':hover'))stop(p)})}),{threshold:.7});
+// Hover, focus and first-view behaviour, shared by the tiles and the "next" banner
+const wire=(c,x)=>{const p=c.querySelector('.p,.np');once.observe(c);
+ c.addEventListener('pointerenter',e=>{if(e.pointerType!='mouse')return;play(p);peek(x,e.clientX,e.clientY)});
+ c.addEventListener('pointermove',e=>{if(e.pointerType=='mouse')at(e.clientX,e.clientY)});c.addEventListener('pointerleave',()=>{stop(p);hide()});
+ c.addEventListener('focus',()=>{if(c.matches(':focus-visible')&&!back){play(p);const q=p.getBoundingClientRect();peek(x,q.left,q.top)}});c.addEventListener('blur',()=>{stop(p);hide()})};
+X.forEach(x=>wire($('c-'+x.id),x));
+const me=$('me'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const roll=()=>{if(root.classList.contains('still')||calm.matches)me.pause();else me.play().catch(()=>{})};
+const still=v=>{root.classList.toggle('still',v);roll();$('ps').setAttribute('aria-pressed',v);if(v)document.querySelectorAll('.c .p,.np').forEach(p=>p.classList.remove('play'));try{localStorage.setItem('still',v?1:'')}catch{}};
+$('ps').onclick=()=>still(!root.classList.contains('still'));try{if(localStorage.getItem('still'))still(true)}catch{}
+roll();calm.addEventListener('change',roll);
+let cur=null,back=false;
+const show=first=>{const h=location.hash.slice(1),x=X.find(a=>a.id==h);if(h=='kontakt'){$('kontakt').scrollIntoView();return}
+ const prev=cur;cur=x||null;hide();
+ const go=()=>{for(const i of['hi','pan','home'])$(i).hidden=!!x;$('detail').hidden=!x;x?me.pause():roll();
+  if(x){$('detail').innerHTML=detail(x);wire($('detail').querySelector('.nx'),X[(X.indexOf(x)+1)%X.length]);scrollTo({top:0,behavior:'instant'});if(!first)$('dh').focus({preventScroll:true})}
+  else if(h=='ueber')scrollTo({top:0});
+  else if(prev){const c=$('c-'+prev.id);c.scrollIntoView({block:'center',behavior:'instant'});back=true;c.focus({preventScroll:true});back=false}
+  else if(h=='stationen')$('stationen').scrollIntoView()};
+ if(!first&&(x||prev)&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const p=(x&&!prev?$('c-'+x.id):!x&&prev?$('c-'+prev.id):null)?.querySelector('.p');if(p&&x)p.style.viewTransitionName='pic';document.startViewTransition(()=>{if(p)p.style.viewTransitionName=x?'':'pic';go()}).finished.finally(()=>{if(p)p.style.viewTransitionName=''})}else go()};
+addEventListener('hashchange',()=>show());addEventListener('keydown',e=>{if(e.key=='Escape'&&cur)location.hash='stationen'});show(true);
+const set=l=>{root.lang=l;$('ps').setAttribute('aria-label',l=='de'?'Animationen anhalten':'Pause animations');for(const x of['de','en'])$(x).setAttribute('aria-pressed',x==l);try{localStorage.setItem('lang',l)}catch{}};
+set('de');$('de').onclick=()=>set('de');$('en').onclick=()=>set('en');try{if(localStorage.getItem('lang')=='en')set('en')}catch{}
+$('cp').onclick=async()=>{const b=$('cp');try{await navigator.clipboard.writeText('mrunalinide@gmail.com');b.innerHTML=t(['Kopiert','Copied'])}catch{b.innerHTML=t(['Bitte markieren','Please select it'])}setTimeout(()=>b.innerHTML=t(['Adresse kopieren','Copy address']),1800)};
+}
+</script>
+</body>
+</html>
