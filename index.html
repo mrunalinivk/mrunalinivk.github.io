@@ -92,7 +92,8 @@ h2{font-size:clamp(26px,2.8vw,34px);line-height:1.1;font-weight:700;letter-spaci
 .play .pf{animation:pf 1.5s ease-out infinite}@keyframes pf{15%{opacity:.95}to{opacity:0;transform:translate(-34px,-52px)}}
 .play .cv{animation:cv 3.2s linear infinite}@keyframes cv{to{transform:translateX(305px)}}
 .hd{transform-origin:240px 106px}.play .hd{animation:ro 3.2s linear infinite}
-.still *{animation-play-state:paused!important}
+/* Pause stops the pictures only; text always appears */
+.still :is(.pan,.p,.np) *{animation-play-state:paused!important}
 @media(max-width:900px){.g{grid-template-columns:1fr 1fr}}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.g{grid-template-columns:minmax(0,1fr);gap:32px}.c.wide{grid-column:auto}}
 .c .p{transition:box-shadow .2s}.c:hover .p{box-shadow:0 10px 26px #2C343B26}
